@@ -1,6 +1,4 @@
 
-#  Documentation Template
-
 ## Summary 
 The first line of the documentation comment is the symbol's summary. The summary is 1 complete sentence with a period at the end. The summary sentence makes sense out of context (i.e. if the summary appears on another page). In general, the summary is as short as possible while fully explaining the essence of the symbol.
 

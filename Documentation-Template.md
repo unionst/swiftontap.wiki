@@ -32,7 +32,7 @@ The overview has 3 parts:
 
 
 - Rule B): Any time you reference another symbol, you should make it a link. Links are specified using the usual `Symbol` notation, with backticks on each side. They also must specify the full path of the symbol, including any parent symbols in which it's declared. For example, if we have header code like this,
-
+```swift
         protocol View {
             var body: some View { get }
         }
@@ -40,7 +40,7 @@ The overview has 3 parts:
         extension View {
             func foregroundColor(_ color: Color) { ... }
         }
-        
+```        
 then a link to view is referenced by typing `View`, and links to body and foreground color are `View/body` and `View/foregroundColor(_:)`. We will provide an explicit path list for duplicative paths (i.e. `Text/init(_:)`).  The documentation parser will automatically know to display the words "body" and "foregroundColor(_:)" rather than the full path. 
     
 
@@ -51,8 +51,8 @@ then a link to view is referenced by typing `View`, and links to body and foregr
 
 
 - Rule E): Code examples should have no extra information beyond what the user needs to fully understand how to use the symbol.
-    - Incorrect:
-    
+* Incorrect:
+```swift    
             struct BananaView: View {
                 var body: some View {
                     VStack {
@@ -63,9 +63,11 @@ then a link to view is referenced by typing `View`, and links to body and foregr
                     .buttonStyle(BananaButtonStyle(color: .yellow))
                 }
             }
-            
-    - Correct:
-    
+```
+ 
+* Correct:
+ 
+```swift    
             struct BananaView: View {
                 var body: some View {
                     VStack {
@@ -76,12 +78,12 @@ then a link to view is referenced by typing `View`, and links to body and foregr
                     .buttonStyle(BananaButtonStyle(color: .yellow))
                 }
             }
-
+```
 
 - Rule F): Each variable, structure, function, and any other type that is necessary to understand the core concept of a symbol should be named after what they are trying to accomplish.  Strings should adhere to the Banana naming ruleset. 
 
  - Incorrect: BananaView should be "ExampleView""
- 
+```swift 
          struct BananaView: View {
              var color: Color
              
@@ -90,9 +92,9 @@ then a link to view is referenced by typing `View`, and links to body and foregr
                     .foregroundColor(color)
              }
          }
-         
+```         
 - Incorrect: Hello world should be "🍌🍌"
-         
+```swift         
          struct BananaView: View {
              var color: Color
              
@@ -101,9 +103,9 @@ then a link to view is referenced by typing `View`, and links to body and foregr
                     .foregroundColor(color)
              }
          }
-         
+```         
 - Incorrect: foo should be color
-                  
+```swift                  
           struct ExampleView: View {
               var foo: Color
               
@@ -112,9 +114,9 @@ then a link to view is referenced by typing `View`, and links to body and foregr
                       .foregroundColor(foo)
               }
           }
-
+```
 - Correct: 
-
+```swift
         struct ExampleView: View {
             var color: Color
             
@@ -123,7 +125,7 @@ then a link to view is referenced by typing `View`, and links to body and foregr
                     .foregroundColor(color)
             }
         }
-
+```
 
 - Rule G): All strings should use the "Banana", "Apple", "Peach" prefix nomenclature scheme. 
 
@@ -162,11 +164,11 @@ Incorrect:
 ```
 
 Correct: 
-
+```swift
     struct BananaView {
          var child: String
     }
-
+```
 
 - Rule J): When in doubt, write another example 
 
